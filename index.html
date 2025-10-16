@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schoova - School Productivity Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <header class="game-header">
+            <h1 class="game-title">🎮 SCHOOVA 🎮</h1>
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="stat-label">POINTS</span>
+                    <span id="points" class="stat-value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">STREAK</span>
+                    <span id="streak" class="stat-value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">LEVEL</span>
+                    <span id="level" class="stat-value">1</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Game Area -->
+        <main class="game-main">
+            <!-- Task Input Section -->
+            <section class="task-input-section">
+                <h2 class="section-title">📝 ADD NEW TASK</h2>
+                <div class="input-container">
+                    <input type="text" id="taskInput" placeholder="Enter your task..." maxlength="100">
+                    <button id="addTaskBtn" class="game-button">ADD TASK</button>
+                </div>
+            </section>
+
+            <!-- Task List Section -->
+            <section class="task-list-section">
+                <h2 class="section-title">📋 YOUR TASKS</h2>
+                <div id="taskList" class="task-list">
+                    <!-- Tasks will be dynamically added here -->
+                </div>
+            </section>
+
+            <!-- Achievement Section -->
+            <section class="achievement-section">
+                <h2 class="section-title">🏆 ACHIEVEMENTS</h2>
+                <div id="achievements" class="achievements">
+                    <!-- Achievements will be dynamically added here -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Particle Effects Container -->
+        <div id="particles"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
